@@ -32,7 +32,6 @@
 <h3 align="left">🚀 Projects</h3>
 
 <p align="left">
-- 🔐 <b><a href="YOUR_SECURE_QR_SENTINEL_REPO_LINK">Secure QR Sentinel</a></b> — Scans QR codes, analyzes decoded content, and assesses potential URL threats using heuristics and threat intelligence<br><br>
 - 🛡️ <b><a href="YOUR_SOC_PROJECT_REPO_LINK">Security Event Monitoring & Incident Management</a></b> — A SOC lab project using Wazuh for security monitoring, log collection, and incident investigation<br><br>
 - ☁️ <b><a href="YOUR_CLOUD_LOG_ANALYTICS_REPO_LINK">Scalable Cloud Log Analytics Engine</a></b> — A Flask-based application for cloud log processing and analysis using AWS services and rule-based detection
 </p>
