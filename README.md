@@ -29,11 +29,6 @@
 
 ###
 
-<h3 align="left">🚀 Projects</h3>
-
-<p align="left">
-- 🛡️ <b><a href="YOUR_SOC_PROJECT_REPO_LINK">Security Event Monitoring & Incident Management</a></b> — A SOC lab project using Wazuh for security monitoring, log collection, and incident investigation<br><br>
-</p>
 
 ###
 
